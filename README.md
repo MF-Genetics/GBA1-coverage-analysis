@@ -2,18 +2,22 @@
 Automated amplicon read-depth analysis for GBA1 genotyping
 The analysis program (covarageanalysis_R1.py) runs on Python version 3.
 
+## Usage
 After running the analysis program, a dialog box will appear prompting you to specify the “coverage analysis report” folder to be analyzed.
 
 Input folder type: Amplicon Coverage Analysis Report
+
 Company: Thermo Fisher Scientific
+
 Device: Ion S5 sequencer 
  
+
 After running the analysis program, a drop-down menu will appear where you can select a gene (or all genes) to be analyzed.
 Two result files appears in the coverage analysis report folder.
 1. result.xlsx
 2. resultHighlighted_[gene].xlsx     [gene] indicates the selected gene. (e.g. GBA)
 
-
+## Requirements
 The following additional libraries are required. We have verified that it works with the following versions.
 
 numpy==2.0.1

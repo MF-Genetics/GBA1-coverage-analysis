@@ -18,7 +18,7 @@ For example, a suffix such as "_PARK_Mix_V4_F7_Ion540_coverageAnalysisReport" is
 
 <br>
 After running the analysis program, a drop-down menu will appear where you can select a gene (or all genes) to be analyzed.
-Two result files appears in the coverage analysis report folder.
+Two result files appears in the coverage analysis report folder. The data contained in these two files is identical.
 
 1. result.xlsx
  

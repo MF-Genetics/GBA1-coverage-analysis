@@ -3,7 +3,7 @@ Automated amplicon read-depth analysis for GBA1 genotyping
 The analysis program (covarageanalysis_R1.py) runs on Python version 3.
 
 ## Usage
-After running the analysis program, a dialog box will appear prompting you to specify the “coverage analysis report” folder to be analyzed.
+After running the analysis program on a command line, a dialog box appears prompting you to specify the “coverage analysis report” folder to be analyzed.
 
 Input folder type: Amplicon Coverage Analysis Report
 
@@ -12,22 +12,22 @@ Company: Thermo Fisher Scientific
 <br>
 For example, a suffix such as "_PARK_Mix_V4_F7_Ion540_coverageAnalysisReport" is included in the folder name.
 
-"PARK_Mix_V4_F7" indicates PARK gene panel/project, Mix, version V4, and plate/well or batch F7.
+"PARK_Mix_V4_F7" indicates the PARK gene panel/project, Mix, version V4, and plate/well or batch F7.
 
-"Ion540" indicates he sequencing run was performed on an Ion 540™ Chip. We used a Ion S5 sequencer.
+"Ion540" indicates that the sequencing run was performed on an Ion 540™ Chip. We used an Ion S5 sequencer.
 
 <br>
-After running the analysis program, a drop-down menu will appear where you can select a gene (or all genes) to be analyzed.
+After running the analysis program, a drop-down menu appears, where you can select a gene (or all genes) for analysis.
 Two result files appears in the coverage analysis report folder. The data contained in these two files is identical.
 
 1. result.xlsx
  
 2. resultHighlighted_[gene].xlsx     [gene] indicates the selected gene. (e.g. GBA)
 
-When the relative length is between 0.3 and 0.7, that cell is highlighted in orange. When the relative length is greater than 1.3, that cell is highlighted in red.
+When the relative length is between 0.3 and 0.7, that cell is highlighted in orange. Cells with relative lengths greater than 1.3 are highlighted in red.
 
 <br>
-The number of barcodes is specified by "Cmax" on line 17 of the program. It can be changed to match your environment.
+The number of barcodes is specified by "Cmax" on line 17 of the program. This variable can be changed to match your environment.
 
 ## Requirements
 The following additional libraries are required. We have verified that it works with the following versions.

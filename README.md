@@ -20,8 +20,15 @@ Ion540 indicates he sequencing run was performed on an Ion 540™ Chip.
 <br>
 After running the analysis program, a drop-down menu will appear where you can select a gene (or all genes) to be analyzed.
 Two result files appears in the coverage analysis report folder.
+
 1. result.xlsx
+ 
 2. resultHighlighted_[gene].xlsx     [gene] indicates the selected gene. (e.g. GBA)
+
+When the relative length is between 0.3 and 0.7, that cell is highlighted in orange. When the relative length is greater than 1.3, that cell is highlighted in red.
+
+<br>
+The number of barcodes is specified by "Cmax" on line 17 of the program. It can be changed to match your environment.
 
 ## Requirements
 The following additional libraries are required. We have verified that it works with the following versions.

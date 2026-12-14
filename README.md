@@ -15,6 +15,9 @@ Two result files appears in the coverage analysis report folder.
 
 
 The following additional libraries are required. We have verified that it works with the following versions.
+
 numpy==2.0.1
+
 pandas=2.2.3
+
 openpyxl=3.1.5

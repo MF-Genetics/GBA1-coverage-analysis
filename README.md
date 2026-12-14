@@ -5,9 +5,11 @@ The analysis program (covarageanalysis_R1.py) runs on Python version 3.
 ## Usage
 After running the analysis program, a dialog box will appear prompting you to specify the “coverage analysis report” folder to be analyzed.
 
-Input folder type: Amplicon Coverage Analysis Report
-Company: Thermo Fisher Scientific
-Device: Ion S5 sequencer 
+  Input folder type: Amplicon Coverage Analysis Report
+
+  Company: Thermo Fisher Scientific
+
+  Device: Ion S5 sequencer 
 
 For example, a suffix such as "_PARK_Mix_V4_F7_Ion540_coverageAnalysisReport" is included in the folder name.
 

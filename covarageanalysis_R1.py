@@ -60,7 +60,7 @@ df2.insert(0,'contig_id', wb1['contig_id'].values)
 df2.insert(0,'region_id', wb1['region_id'].values)
 df2 = df2.set_index('region_id')
 
-# 遺伝子の選択
+# Gene selection
 gene = ''
 
 genelist = ['ALL'] + np.unique(df2['gene'].values).tolist()
@@ -99,6 +99,7 @@ else:
     
 N = df3.shape[0]
 
+# Save the result
 xlsxname = studyfolder + '/result.xlsx'
 df3.to_excel(xlsxname)
 
@@ -207,6 +208,6 @@ if gene == 'ALL':
         ws.column_dimensions['D'].width = 12
         ws.column_dimensions['G'].width = 20
 
-# 遺伝子名をつけてExcelファイルを保存
+# Save the results with highlights
 xlsxname2 = studyfolder + '/resultHighlighted_' + gene + '.xlsx'
 wb.save(xlsxname2)

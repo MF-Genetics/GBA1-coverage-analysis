@@ -30,6 +30,11 @@ When the relative length is between 0.3 and 0.7, that cell is highlighted in ora
 <br>
 The number of barcodes is specified by "Cmax" on line 17 of the program. This variable can be changed to match your environment.
 
+## Sample
+You can download a sample data (Sample_PARK_Mix_V9_Ion540_coverageAnalysisReport.zip) and test the coverage analysis.
+
+The folder in which the zip file is unzipped is the target of the analysis.
+
 ## Requirements
 The following additional libraries are required. We have verified that it works with the following versions.
 

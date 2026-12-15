@@ -1,5 +1,6 @@
 # GBA1-coverage-analysis
-Automated amplicon read-depth analysis for GBA1 genotyping
+Automated amplicon read-depth analysis for GBA1 genotyping using a Thermo Fisher Scientific sequencer.
+
 The analysis program (covarageanalysis_R1.py) runs on Python version 3.
 
 ## Usage
@@ -8,8 +9,6 @@ After running the analysis program on a command line, a dialog box appears promp
 `python covarageanalysis_R1.py`
 
 Input folder type: Amplicon Coverage Analysis Report
-
-Company: Thermo Fisher Scientific
 
 <br>
 For example, a suffix such as "_PARK_Mix_V4_F7_Ion540_coverageAnalysisReport" is included in the folder name.

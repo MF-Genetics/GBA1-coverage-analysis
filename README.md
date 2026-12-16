@@ -1,7 +1,7 @@
 # GBA1-coverage-analysis
 Automated amplicon read-depth analysis for GBA1 genotyping using a Thermo Fisher Scientific sequencer.
 
-This analysis uses Ion Torrent Amplicon Coverage Analysis Reports as input and generates an Excel file containing normalized amplicon read depths for each sample, organized by gene, with abnormal read-depth values highlighted. One practical application of this approach is the detection of potential read misassignments between a gene (e.g., GBA1) and its highly homologous pseudogene (e.g., GBAP1) based on characteristic reductions in amplicon read depth.
+This analysis uses Ion Torrent Amplicon Coverage Analysis Reports as input and generates an Excel file containing normalized amplicon read depths for each sample, organized by gene, with abnormal read-depth values highlighted. One practical application of this approach is the detection of potential read misassignments between a target gene (e.g., GBA1) and its highly homologous pseudogene (e.g., GBAP1) based on characteristic reductions in amplicon read depth.
 
 The analysis script (coverageanalysis_R1.py) runs on Python version 3.
 

@@ -35,7 +35,7 @@ The number of barcodes is specified by "Cmax" on line 17 of the program. This va
 ## Sample
 You can download a sample data (Sample_PARK_Mix_V9_Ion540_coverageAnalysisReport.zip) and test the coverage analysis.
 
-The folder in which the zip file is unzipped is the target of the analysis.
+The folder in which the zip file is unzipped is the input of the analysis.
 
 ## Requirements
 The following additional libraries are required. We have verified that it works with the following versions.

@@ -25,7 +25,7 @@ Two result files appears in the coverage analysis report folder. The data contai
 
 1. result.xlsx
  
-2. resultHighlighted_[gene].xlsx     ([gene] indicates the selected gene. (e.g., *GBA*))
+2. resultHighlighted_[gene].xlsx     ([gene] indicates the selected gene. e.g., *GBA*)
 
 When the relative length is between 0.3 and 0.7, that cell is highlighted in orange. Cells with relative lengths greater than 1.3 are highlighted in red.
 
